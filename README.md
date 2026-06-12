@@ -1,1 +1,1 @@
-# Tryaksh-Yoga-
+https://claude.ai/public/artifacts/9dcf6909-dabd-491d-b553-52cf43a6de3a
